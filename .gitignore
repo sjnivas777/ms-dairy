@@ -1,0 +1,36 @@
+# ===== Secrets (never commit) =====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+
+# ===== Build output =====
+backend/target/
+frontend/dist/
+frontend/node_modules/
+node_modules/
+
+# ===== Logs =====
+*.log
+logs/
+
+# ===== IDE / OS =====
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+.DS_Store
+Thumbs.db
+*.swp
+
+# ===== Local uploads added during testing (seed images are kept) =====
+backend/uploads/tmp/
+backend/uploads/test/
+
+# ===== QA screenshots =====
+qa/

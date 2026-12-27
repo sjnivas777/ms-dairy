@@ -1,0 +1,11 @@
+# Netlify configuration for the MS Dairy static frontend.
+# The frontend is plain HTML/CSS/JS. There is no build step.
+[build]
+  publish = "frontend"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
